@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.child{
+    height: 200px;
+    width: 200px;
+    background-color: #FFE797;
+    border-radius: 10px;
+}
+
+.box{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+button{
+    padding: 10px 20px;
+    font-size: 15px;
+    background-color:#FCB53B;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+
+}
+
+button:active{
+    scale: 0.9;
+
+}
